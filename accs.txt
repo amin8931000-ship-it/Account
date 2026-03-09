@@ -1,3 +1,1 @@
-# Add your Microsoft accounts here in one of these formats:
-#
-# Example:
+amin89310@outlook.com:mdalamin1
